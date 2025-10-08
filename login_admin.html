@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin - Mochi Delight</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Diletakkan di Sini */
+        :root {
+            --primary-color: #800020; /* Merah Marun/Burgundy */
+            --secondary-color: #F5F5DC; /* Krem/Off-white */
+            --text-light: #ffffff;
+            --text-dark: #333;
+            --accent-color: #FFC0CB; /* Mochi Pink */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            /* Latar belakang halaman login penuh dengan warna krem */
+            background-color: var(--secondary-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* --- LOGIN BOX STYLE --- */
+        .login-container {
+            max-width: 400px;
+            width: 100%;
+            padding: 40px;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .login-container h2 {
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+        
+        /* Input Group Styling */
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 400;
+        }
+        
+        .form-group input[type="text"],
+        .form-group input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            /* Warna input agak transparan dan teks gelap */
+            background-color: rgba(255, 255, 255, 0.95);
+            color: var(--text-dark);
+            transition: border 0.3s;
+        }
+        
+        .form-group input:focus {
+            outline: none;
+            border: 2px solid var(--accent-color);
+        }
+        
+        /* Button Styling */
+        .btn-login {
+            background-color: var(--accent-color); /* Warna Mochi Pink */
+            color: var(--primary-color);
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: 700;
+            transition: background-color 0.3s;
+            width: 100%;
+            margin-top: 10px;
+        }
+        
+        .btn-login:hover {
+            background-color: #e0b4c0; /* Sedikit lebih gelap saat di-hover */
+        }
+
+        /* Link kembali ke beranda */
+        .back-link {
+            display: block;
+            margin-top: 25px;
+            font-size: 0.9em;
+        }
+
+        .back-link a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .back-link a:hover {
+            color: var(--text-light);
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Login Admin Mochi Delight</h2>
+        
+        <form action="#" method="POST" onsubmit="alert('Ini adalah simulasi Login. Data tidak diproses.'); return false;">
+            
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Masukkan Username" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Masukkan Password" required>
+            </div>
+            
+            <button type="submit" class="btn-login">Masuk ke Dashboard</button>
+        </form>
+
+        <p class="back-link">
+            <a href="jual_mochi.html">← Kembali ke Halaman Utama</a>
+        </p>
+    </div>
+
+</body>
+</html>
